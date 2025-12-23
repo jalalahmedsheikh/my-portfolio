@@ -17,7 +17,7 @@ const commonClass =
 
 const Form = () => {
   return (
-    <div>
+    <div netlify >
       <p className="text-[12px] xs:text-[14px] max-lg:text-center sm:text-lg font-normal text-soft-dark">
         I'm always open to discussing product design work or partnership
         opportunities.
